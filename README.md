@@ -1,62 +1,72 @@
 <div align="center">
-  <img src="banner.png.png" alt="Jay Kanakia MLOps Banner" width="100%">
+  <img src="banner.png" alt="Jay Kanakia LLMOPs Banner" width="100%">
 </div>
 
-# Hi, I'm Jay Kanakia 🛠️🤖
+# Hi, I'm Jay Kanakia 👋
 
-**Systems & MLOps Engineer | GATE AIR 400 | Docker Certified**
+**Building Production AI & MLOps Systems | Agentic RAG, LLMOps & ML Pipelines**
 
-I am an engineer with 8 years of experience in high-stakes infrastructure and quality assurance (Ex-Accenture & BSNL Defense Projects). I specialize in bridging the gap between isolated "notebook models" and scalable, production-grade AI systems, bringing a disciplined, zero-failure operations mindset to MLOps and Generative AI pipelines.
+I am an engineer with 8+ years of experience in systems reliability and quality assurance (BSNL, ex-Accenture), currently transitioning into dedicated **AI, Machine Learning, and MLOps Engineering** roles.
 
----
-
-### 🏗️ What I’m Building
-* **Production MLOps Pipelines:** Automating robust pipeline lifecycles with continuous tracking (DVC, MLflow), tuning (Optuna), and deployment (AWS).
-* **Agentic Workflows:** Developing self-correcting, cost-controlled RAG architectures using LangGraph and Pydantic validation.
-* **Infrastructure Optimization:** Scaling data architectures to minimize cloud cost and compute overhead through resource-efficient engineering.
+My focus is moving GenAI and ML systems out of experimental notebooks into **deterministic, evaluated, and cost-controlled production environments**—where latency, accuracy, and failure modes are measured rather than guessed.
 
 ---
 
-### 💻 Technical Ecosystem
+### 🏗️ What I'm Building
+
+- **Agentic AI & RAG Systems:** Self-correcting, bounded-retry RAG architectures using LangGraph, LangChain, Qdrant, and Pydantic guardrails.
+- **LLM Evaluation & Context Engineering:** Systematic RAG/agent evaluation pipelines (DeepEval), MCP workflows, and disciplined context management to prevent token bloat and silent degradation.
+- **Production MLOps Pipelines:** Reproducible training and serving workflows with DVC, MLflow, Optuna, FastAPI, Docker, and automated AWS deployments.
+
+---
+
+### 💻 Technical Stack
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **MLOps & DevOps** | Docker (Certified), MLflow, DVC, AWS (EC2, S3, ECR, CodeDeploy), GitHub Actions, CI/CD, Optuna |
-| **GenAI & LLMs** | Agentic RAG, LangChain, LangGraph, FastAPI, Pydantic Guardrails, Qdrant Vector DB, Tool Routing |
-| **Machine Learning** | Python, Scikit-Learn, LightGBM, XGBoost, RandomForest, Stacking Regressors, Pandas, NumPy |
-| **Systems & QA** | Hardware System Validation, Network Acceptance Testing (NFS/NCN), Root Cause Analysis, GR Compliance |
-
----
-
-### 🐳 Certifications & Credentials
-* **Docker Certified Associate (DCA)** — *Professional Docker Certification (2026)*
-* **GATE (Graduate Aptitude Test in Engineering)** — *All India Rank (AIR) **400** (Top 0.1% nationwide)*
+| **GenAI & Agentic AI** | LangChain, LangGraph, RAG, Context Engineering, Prompt Engineering, MCP, Pydantic, Qdrant, DeepEval, LLM & Agent Evals, AI Security |
+| **MLOps & Cloud** | Docker, AWS (EC2, S3, ECR, CodeDeploy, ASG), MLflow, DVC, GitHub Actions, CI/CD |
+| **ML & Backend** | Python, FastAPI, Streamlit, Scikit-Learn, LightGBM, XGBoost, Optuna, Dask, SciPy |
+| **Systems & QA** | Systems Reliability, Acceptance Testing, Root Cause Analysis, Performance Benchmarking |
 
 ---
 
 ### 🚀 Featured Projects
 
-#### 📝 [PaPeer — Agentic RAG with Stateful Guardrails](https://github.com/jay-kanakia/papeer_rag_project)
-A production-grade agentic assistant built to ingest, cross-examine, and validate scientific literature with dynamic web/vector routing.
-* **Stack:** LangChain, LangGraph, Qdrant, Pydantic, DeepEval, Docker, AWS EC2.
-* **Highlight:** Integrated structured Pydantic self-correction loops and deterministic cost-control loops (`MAX_RETRIEVAL_ATTEMPTS = 3`) to eliminate infinite token loops.
+#### 1. [PaPeer — Agentic RAG with Stateful Guardrails](https://github.com/jay-kanakia/papeer_rag_project)
+A production-oriented agentic assistant built to ingest, cross-examine, and validate scientific literature with dynamic vector/web routing.
+- **Stack:** Python, LangGraph, LangChain, Qdrant, Pydantic, DeepEval, Streamlit, Docker, AWS EC2
+- **Highlight:** Enforced structured Pydantic self-correction loops and deterministic cost-control bounds (`MAX_RETRIEVAL_ATTEMPTS = 3`), benchmarked locally with DeepEval and deployed on AWS EC2.
 
-#### 📦 [Swiggy Delivery Time Prediction (End-to-End MLOps)](https://github.com/jay-kanakia/swiggy_delivery_time_prediction)
-A full-lifecycle MLOps pipeline using LightGBM and a Stacking Regressor to predict end-to-end delivery latencies.
-* **Stack:** Python, LightGBM, RandomForest, MLflow, DVC, Docker, AWS ECR/EC2.
-* **Highlight:** Built modular engineering workflows incorporating DVC data/model versioning, MLflow experiment tracking, and AWS deployment pipelines.
+#### 2. [Swiggy Delivery Time Prediction — End-to-End MLOps Pipeline](https://github.com/jay-kanakia/swiggy_delivery_time_prediction)
+A full-lifecycle, reproducible MLOps pipeline predicting food delivery latency (**MAE: 3.07 mins**, **R²: 83.25%**).
+- **Stack:** Python, LightGBM, RandomForest, Stacking Regressor, Optuna, MLflow, DVC, FastAPI, Docker, GitHub Actions, AWS (ECR, S3, CodeDeploy, ASG)
+- **Highlight:** Automated experiment tracking (MLflow via DagsHub), data versioning (DVC), FastAPI serving, and containerized CI/CD rollouts to AWS.
 
-#### ⚡ [Spotify Recommender — Large-Scale Data Optimization](https://github.com/jay-kanakia/spotify-hybrid-recommender-system)
-A high-throughput music recommendation engine optimizing large data chunk processing via Dask.
-* **Stack:** Dask, SciPy Sparse Matrices, Python.
-* **Highlight:** Designed a strategic data compression layer using SciPy sparse matrices, slashing the active production data footprint from **60GB to 31MB** for massive cloud cost savings.
-
----
-
-### 📊 Professional Pedigree
-* **BSNL:** Managed quality assurance, system validation, and risk mitigation for Defense Networks (**NFS & NCN**) securing ₹500+ Crore infrastructures.
-* **Accenture:** Managed software quality assurance and SDLC Agile sprint deliveries for global enterprise systems.
+#### 3. [Spotify Hybrid Recommender — Large-Scale Data Optimization](https://github.com/jay-kanakia/spotify-hybrid-recommender-system)
+A scalable hybrid recommendation engine built to handle 10M+ user-track interactions on lightweight cloud infrastructure.
+- **Stack:** Python, Dask, SciPy Sparse Matrices, DVC, Docker, GitHub Actions, AWS (ECR, CodeDeploy, EC2)
+- **Highlight:** Compressed a 60GB active dense data footprint down to **31MB** (99.9% reduction) using SciPy sparse matrices and Dask parallel processing.
 
 ---
 
-📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/jaykanakia-mlops/)
+### 🐳 Certifications
+
+- **Docker Certified Associate** — CampusX (2026)
+- **Context Engineering, Prompt Engineering & Advanced RAG** — CampusX (2026)
+- **Data Science Mentorship Program & Docker for Machine Learning** — CampusX (2026)
+
+---
+
+### 📊 Background
+
+- **BSNL (2018 – Present):** Quality Assurance, Acceptance Testing, and Systems Reliability validation for large-scale, mission-critical network and security infrastructure.
+- **Accenture (2016 – 2017):** Associate Software Engineer — enterprise application support, software QA, debugging, and SDLC delivery.
+
+---
+
+### 📫 Connect
+
+- **LinkedIn:** [linkedin.com/in/jaykanakia-mlops](https://www.linkedin.com/in/jaykanakia-mlops)
+- **Email:** jay.kanakia26@gmail.com
+- **Target Roles:** AI Engineer | GenAI / LLM Engineer | LLMOps Engineer | MLOps Engineer | Machine Learning Engineer (Mumbai / Remote)
